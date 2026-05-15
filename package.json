@@ -1,0 +1,15 @@
+{
+  "name": "vlogger-ai",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A distraction-free, long-form video learning platform powered by the YouTube Data API.",
+  "scripts": {
+    "dev": "node --watch server/index.js",
+    "start": "node server/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
